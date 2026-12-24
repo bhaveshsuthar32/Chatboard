@@ -11,6 +11,7 @@ import {
 import authMiddleware from "../middleware/auth.middleware.js";
 import { createConversation, getUserConversations } from "../controllers/conversation.controller.js";
 import { getMessages } from "../controllers/message.controller.js";
+import { getAllUsers } from "../controllers/user.controller.js";
 
 
 const router = express.Router();
@@ -20,6 +21,7 @@ router.post("/register", registerUser);
 router.post("/login", loginUser);
 router.post("/refresh", refreshAccessToken);
 
+router.get("/users", authMiddleware, getAllUsers);
 // Conversation routes
 router.post("/conversations", authMiddleware, createConversation);
 router.get("/conversations", authMiddleware, getUserConversations);

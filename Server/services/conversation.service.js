@@ -84,7 +84,7 @@ export const getUserConversationsService = async (userId) => {
 
     const result = await pool.query(
         `SELECT
-            c.id AS conversation_id,
+            c.id AS id,
             c.created_at,
 
             u.id AS user_id,

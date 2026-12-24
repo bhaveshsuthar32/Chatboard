@@ -53,7 +53,15 @@ const app = express();
 const PORT = process.env.PORT || 4001;
 
 // Middlewares
-app.use(cors());
+
+// app.use(cors());
+
+app.use(cors({
+  origin: "http://localhost:5173",
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  credentials: true,
+}));
+
 app.use(express.json());
 
 // Test route
