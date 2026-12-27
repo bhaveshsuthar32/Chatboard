@@ -27,7 +27,7 @@
 
   const api = axios.create({
     // baseURL: "http://localhost:4000",
-    baseURL: "https://chatboard-kbng.vercel.app/",
+    baseURL: "https://chatboard-kbng.vercel.app",
     headers: {
       "Content-Type": "application/json",
     },

@@ -58,7 +58,7 @@ const PORT = process.env.PORT || 4001;
 
 app.use(cors({
 //   origin: "http://localhost:5173",
-  origin: "https://chatboard-pi.vercel.app/",
+  origin: "https://chatboard-pi.vercel.app",
   methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true,
 }));

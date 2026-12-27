@@ -6,7 +6,7 @@ import { io } from "socket.io-client";
 //   transports: ["websocket"],
 // });
 
-const socket = io("https://chatboard-kbng.vercel.app/", {
+const socket = io("https://chatboard-kbng.vercel.app", {
   autoConnect: false,
   transports: ["websocket"],
 });
